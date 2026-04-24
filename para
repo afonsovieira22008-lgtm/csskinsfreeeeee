@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Pergunta</title>
+
+    <style>
+        body {
+            background: linear-gradient(to right, #667eea, #764ba2);
+            font-family: Arial;
+            text-align: center;
+            color: white;
+            margin-top: 100px;
+        }
+
+        h2 {
+            font-size: 30px;
+        }
+
+        button {
+            padding: 15px 30px;
+            margin: 10px;
+            font-size: 18px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            transform: scale(1.1);
+        }
+
+        .sim {
+            background-color: #00c853;
+            color: white;
+        }
+
+        .nao {
+            background-color: #d50000;
+            color: white;
+        }
+
+        #resposta {
+            margin-top: 30px;
+            font-size: 22px;
+        }
+    </style>
+
+</head>
+<body>
+
+    <h2>Manuel é gay?</h2>
+
+    <button class="sim" onclick="responder('Sim')">Sim</button>
+    <button class="nao" onclick="responder('Não')">Não</button>
+
+    <p id="resposta"></p>
+
+    <script>
+        function responder(resp) {
+            if (resp === "Não") {
+                document.getElementById("resposta").innerText =
+                "Toda gente sabe, não precisas de te esconder atrás do armário!";
+            } else if (resp === "Sim") {
+                document.getElementById("resposta").innerText =
+                "Ele é mesmo";
+            }
+        }
+    </script>
+
+</body>
+</html>
